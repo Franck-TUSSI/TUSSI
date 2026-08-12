@@ -1,0 +1,21 @@
+# Cache & IDE
+__pycache__/
+*.pyc
+.idea/
+.c/
+
+# Fichiers de licences / clés secrètes / configs sensibles
+license.key
+# Décommente la ligne suivante si config.json contient des mots de passe/clés API
+# config.json
+
+# Modèles entraînés et datasets lourds
+trained_model/
+training/
+data/
+history/
+
+# Environnements virtuels (au cas où)
+venv/
+.venv/
+env/

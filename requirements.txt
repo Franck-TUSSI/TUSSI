@@ -1,0 +1,38 @@
+# ══════════════════════════════════════════════════════
+# TUSSI - Dépendances Python
+# Optimisé pour : Core i7 6ème gen / 6 Go RAM / CPU
+# ══════════════════════════════════════════════════════
+# Installation : pip install -r requirements.txt
+# Ou           : python install_deps.py
+# ══════════════════════════════════════════════════════
+
+# ─── IA / Modèles ──────────────────────────────────────
+transformers>=4.40.0       # Tous les modèles HuggingFace
+huggingface-hub>=0.23.0    # Téléchargement des modèles
+sentencepiece>=0.2.0       # Tokenizer pour mT5
+datasets>=2.19.0           # Gestion des datasets ------------
+accelerate>=0.30.0         # Optimisation CPU/GPU -------------
+peft>=0.11.0               # Fine-tuning LoRA (optionnel)
+
+# ─── PyTorch (CPU uniquement) ──────────────────────────
+# torch>=2.3.0             # Installez via install_deps.py
+#                          # (version CPU spécifique recommandée)
+
+# ─── Surveillance système ──────────────────────────────
+psutil>=5.9.0              # CPU, RAM, disque, réseau
+
+# ─── Interface graphique ───────────────────────────────
+# tkinter                  # Inclus avec Python — pas besoin de pip
+
+# ─── Extraction de fichiers ────────────────────────────
+pdfplumber>=0.11.0         # Lire les PDFs
+
+# ─── Images (optionnel) ────────────────────────────────
+Pillow>=10.0.0             # Manipulation d'images
+diffusers>=0.27.0          # Génération d'images (optionnel)
+
+# ─── Compilation en .exe ───────────────────────────────
+pyinstaller>=6.6.0         # Créer l'application Windows
+
+# ─── Utilitaires ───────────────────────────────────────
+numpy>=1.26.0
